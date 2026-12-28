@@ -21,3 +21,4 @@ Desvia-te de jatos de água, aviões e monstrinhos e sobrevive até à dimensão
 - Apanha a caixa ARMA para receberes 5 tiros.
 - A bomba carrega com 5 acertos e depois com 10.
 - O recorde fica guardado no navegador.
+![Esquema do projeto](esquema.svg)
