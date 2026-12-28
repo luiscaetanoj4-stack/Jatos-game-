@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corrida dos Jatos de Água — Descarregar</title>
+<meta name="description" content="Jogo de corrida e saltos para PC, que funciona sem internet. Descarrega grátis.">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:.95rem/1.55 Nunito,system-ui,sans-serif;background:#10173f;color:#fff}
+h1,h2{font-family:Bungee,Impact,sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(1.7rem,5.5vw,3rem)}h2{font-size:1.2rem;margin-bottom:14px}
+.in{max-width:680px;margin:0 auto;padding:30px 18px}
+header{background:linear-gradient(#8fd0ff,#e6f6ff);color:#10173f}
+header p{max-width:34em}
+.dl{display:inline-flex;flex-direction:column;align-items:center;gap:4px;color:inherit;text-decoration:none;font:.9rem Bungee,Impact,sans-serif;padding:6px 12px;transform:translate(var(--x,0px),var(--y,0px)) rotate(var(--g,0deg));transition:transform .35s ease-out}
+.dl svg{width:96px;height:auto;overflow:visible;transition:scale .3s ease}
+.dl:hover svg,.dl:focus-visible svg{scale:1.12}
+.dl:active svg{scale:.94}
+.olho{transform:translate(var(--ox,0px),var(--oy,0px));transition:transform .15s ease-out}
+.boca{transform-box:fill-box;transform-origin:top;transition:transform .25s ease}
+.dl:hover .boca,.dl:focus-visible .boca{transform:scaleY(2.2)}
+@media (prefers-reduced-motion:reduce){.dl,.dl svg,.olho,.boca{transition:none}}
+a:focus-visible{outline:4px solid #ffd43b;outline-offset:4px}
+small{display:block;margin-top:14px;font-weight:700}
+header>svg{display:block;width:100%;height:auto}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:5.5em 1fr;gap:12px;padding:10px 0;border-bottom:1px solid #ffffff2b}
+li b{font-family:Bungee,Impact,sans-serif;font-weight:400;color:#ffd43b}
+.lava{background:linear-gradient(#2b0500,#8a1c00)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:0}
+dt{font-weight:800;color:#ffd43b}dd{margin:0}
+footer{text-align:center;background:#2b0500}
+dialog{width:min(92vw,360px);padding:0;border:4px solid #ffd43b;border-radius:14px;background:linear-gradient(#10173f 55%,#8a1c00);color:#fff;text-align:center;overflow:hidden}
+dialog::backdrop{background:#000a}
+dialog div{padding:20px}
+dialog h2{color:#ffd43b;margin-bottom:8px}
+dialog p{margin:8px 0}
+.jatos{display:flex;justify-content:center;align-items:flex-end;gap:14px;height:60px;border-bottom:8px solid #d9b77e}
+.jatos i{width:16px;height:50px;background:#2f9bff;border-radius:9px 9px 0 0;transform-origin:bottom;animation:jato .7s ease-in-out infinite alternate}
+.jatos i:nth-child(2n){animation-delay:-.45s}
+@keyframes jato{from{transform:scaleY(.35)}}
+dialog button{margin-top:8px;font:.9rem Bungee,Impact,sans-serif;background:#7048e8;color:#fff;border:0;border-radius:10px;padding:11px 20px;cursor:pointer;transition:transform .25s}
+dialog button:hover{transform:translateY(-3px)}
+dialog button:focus-visible{outline:3px solid #ffd43b;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.jatos i{animation:none}dialog button{transition:none}}
+.baixar{display:inline-block;background:#e8590c;color:#fff;font:.9rem Bungee,Impact,sans-serif;text-decoration:none;border-radius:10px;padding:12px 18px}
+</style>
+</head>
+<body>
+<header>
+<div class="in">
+<h1>Corrida dos Jatos de Água</h1>
+<p>Salta os jatos, baixa-te dos aviões, enfrenta os monstrinhos e aguenta o máximo de tempo. Consegues sobreviver até à dimensão de lava?</p>
+<a class="dl" data-dl><svg viewBox="0 0 100 92" aria-hidden="true"><g fill="#7048e8"><rect y="22" width="100" height="70" rx="6"/><rect x="14" width="18" height="28" rx="3"/><rect x="68" width="18" height="28" rx="3"/></g><path fill="#fff" d="M20 38h22v22H20zM58 38h22v22H58z"/><path class="olho" d="M26 44h10v10H26zM64 44h10v10H64z"/><g class="boca"><rect x="32" y="68" width="36" height="9" fill="#1a0505"/><path fill="#fff" d="M35 68h6v4h-6zM47 68h6v4h-6zM59 68h6v4h-6z"/></g></svg><span>Descarregar o jogo</span></a>
+<small>Para PC. Ficheiro ZIP de 6 KB. Funciona sem internet.</small>
+</div>
+<svg viewBox="0 0 800 190" role="img" aria-label="Boneco a saltar um jato de água, com um avião e um monstrinho">
+<rect y="150" width="800" height="40" fill="#d9b77e"/><rect y="150" width="800" height="3" fill="#b8935a"/>
+<g fill="#222"><rect x="236" y="50" width="20" height="20"/><rect x="232" y="70" width="27" height="30"/><rect x="226" y="98" width="11" height="18"/><rect x="254" y="94" width="11" height="18"/></g>
+<g fill="#2f9bff"><rect x="290" y="100" width="26" height="50"/><rect x="560" y="115" width="22" height="35"/></g>
+<g fill="#9fd4ff"><circle cx="303" cy="100" r="16"/><circle cx="571" cy="115" r="13"/></g>
+<g fill="#c92a2a"><rect x="440" y="55" width="70" height="16"/><rect x="496" y="42" width="12" height="16"/></g><rect x="464" y="46" width="22" height="30" fill="#868e96"/>
+<g fill="#7048e8"><rect x="668" y="112" width="48" height="38"/><rect x="674" y="100" width="10" height="14"/><rect x="700" y="100" width="10" height="14"/></g>
+<path fill="#fff" d="M678 122h10v10h-10zM696 122h10v10h-10z"/>
+</svg>
+</header>
+<main>
+<section class="in">
+<h2>O que te espera</h2>
+<ol>
+<li><b>0 s</b><span>Jatos de água no caminho. A cada 20 segundos sobes de nível e tudo fica mais rápido.</span></li>
+<li><b>30 s</b><span>Chegam os aviões.</span></li>
+<li><b>40 s</b><span>Aparecem os monstrinhos, que aguentam 2 tiros.</span></li>
+<li><b>60 s</b><span>Cai a noite. Dia e noite alternam a cada 30 segundos.</span></li>
+<li><b>90 s</b><span>Dimensão de lava: os monstrinhos saltam e mostram os dentes. A cada 80 segundos mudas de dimensão.</span></li>
+</ol>
+</section>
+<section class="lava"><div class="in">
+<h2>Armas</h2>
+<p>Apanha a caixa ARMA para receberes 5 tiros, disparados em rajadas de até 3. A bomba explode aviões e monstrinhos: carrega com 5 acertos na primeira vez e depois a cada 10.</p>
+<h2 style="margin-top:26px">Controlos</h2>
+<dl>
+<dt>Saltar</dt><dd>Espaço, seta para cima ou toque</dd>
+<dt>Baixar-se</dt><dd>Seta para baixo ou deslizar para baixo</dd>
+<dt>Disparar</dt><dd>Tecla Q ou botão Disparar</dd>
+<dt>Bomba</dt><dd>Tecla B ou botão Bomba</dd>
+<dt>Reiniciar</dt><dd>2 cliques no ecrã ou 2 vezes Espaço, no fim do jogo</dd>
+</dl>
+</div></section>
+<section class="in">
+<h2>Como instalar</h2>
+<p>Não precisa de instalação. Descarrega o ZIP, extrai a pasta e abre o ficheiro <strong>index.html</strong> no teu navegador com duplo clique. O teu recorde fica guardado no navegador.</p>
+</section>
+</main>
+<footer><div class="in"><a class="dl" data-dl><svg viewBox="0 0 100 92" aria-hidden="true"><g fill="#7048e8"><rect y="22" width="100" height="70" rx="6"/><rect x="14" width="18" height="28" rx="3"/><rect x="68" width="18" height="28" rx="3"/></g><path fill="#fff" d="M20 38h22v22H20zM58 38h22v22H58z"/><path class="olho" d="M26 44h10v10H26zM64 44h10v10H64z"/><g class="boca"><rect x="32" y="68" width="36" height="9" fill="#1a0505"/><path fill="#fff" d="M35 68h6v4h-6zM47 68h6v4h-6zM59 68h6v4h-6z"/></g></svg><span>Descarregar o jogo</span></a></div></footer>
+<dialog id="painel" aria-labelledby="pt">
+<div class="jatos" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div>
+<h2 id="pt">Prepara-te para correr!</h2>
+<p>Se o jogo não começou a baixar, usa o botão abaixo. Procura o ficheiro <strong>Corrida-dos-Jatos-de-Agua.zip</strong> nas tuas transferências.</p>
+<p>Depois extrai a pasta e abre o <strong>index.html</strong>.</p>
+<p><a class="baixar" data-dl>Baixar o ficheiro do jogo</a></p>
+<form method="dialog"><button>Fechar</button></form>
+</div>
+</dialog>
+<script>
+document.querySelectorAll("[data-dl]").forEach(function(a){a.href="Corrida-dos-Jatos-de-Agua.zip";a.download="Corrida-dos-Jatos-de-Agua.zip"});
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)addEventListener("pointermove",function(e){
+document.querySelectorAll(".dl").forEach(function(a){
+var b=a.querySelector("svg").getBoundingClientRect(),dx=e.clientX-b.left-b.width/2,dy=e.clientY-b.top-b.height/2,d=Math.hypot(dx,dy)||1,f=Math.min(1,d/80),perto=d<170;
+a.style.setProperty("--ox",dx/d*5*f+"px");a.style.setProperty("--oy",dy/d*5*f+"px");
+a.style.setProperty("--x",(perto?dx*.14:0)+"px");a.style.setProperty("--y",(perto?dy*.14:0)+"px");a.style.setProperty("--g",(perto?dx*.05:0)+"deg");
+})});
+document.querySelectorAll("[data-dl]").forEach(function(a){a.addEventListener("click",function(){var d=document.getElementById("painel");if(d.showModal&&!d.open)setTimeout(function(){d.showModal()},100)})});
+</script>
+</body>
+</html>
